@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "profileId": "tucano-cobblemon",
+  "revision": 0,
+  "channel": "test",
+  "releaseSeq": 1,
+  "version": "test-1",
+  "manifestSha256": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+  "files": [
+    {
+      "path": "mods/example.jar",
+      "size": 1024,
+      "sha256": "abababababababababababababababababababababababababababababababab"
+    }
+  ],
+  "unexpected": true
+}

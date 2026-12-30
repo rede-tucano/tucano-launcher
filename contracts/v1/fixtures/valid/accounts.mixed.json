@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "accounts": [
+    {
+      "id": "5627dd98-e6be-3c21-b8a8-e92344183641",
+      "kind": "offline",
+      "nick": "Steve",
+      "uuid": "5627dd98-e6be-3c21-b8a8-e92344183641",
+      "ownsJava": null,
+      "status": "ready",
+      "createdAt": 100,
+      "updatedAt": 100
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "kind": "microsoft",
+      "nick": "FixtureMS",
+      "uuid": "00000000-0000-4000-8000-000000000002",
+      "ownsJava": true,
+      "status": "needs_reauth",
+      "createdAt": 110,
+      "updatedAt": 120
+    }
+  ]
+}

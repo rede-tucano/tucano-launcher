@@ -1,0 +1,51 @@
+[package]
+name = "tucano-launcher"
+version = "0.1.0-beta.4"
+edition = "2021"
+publish = false
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+ed25519-dalek = { version = "2", default-features = false }
+sha1 = "0.10"
+sha2 = "0.10"
+zip = { version = "6", default-features = false, features = ["deflate"] }
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+semver = "1"
+tauri = { version = "2", features = [] }
+tauri-plugin-updater = { version = "=2.14.1", default-features = false, features = ["rustls-tls"] }
+thiserror = "2"
+url = "2"
+tokio = { version = "1", features = ["full"] }
+hickory-resolver = "0.24"
+uuid = { version = "1", features = ["serde", "v4"] }
+md-5 = "0.10"
+keyring = { version = "3", default-features = false, features = ["windows-native"] }
+chacha20poly1305 = "0.10"
+zeroize = "1"
+fastrand = "2"
+tempfile = "3"
+windows-sys = { version = "0.61", features = ["Win32_Storage_FileSystem", "Win32_System_SystemInformation", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+httpdate = "1"
+lru = "0.16"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+bytes = "1.10"
+png = "0.17"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util"] }
+http = "1"
+
+[profile.release]
+strip = true
+lto = "thin"
+codegen-units = 1
+panic = "abort"

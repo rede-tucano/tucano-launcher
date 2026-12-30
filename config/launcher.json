@@ -1,0 +1,13 @@
+{
+  "minecraft": "1.21.1",
+  "loader": {
+    "id": "fabric-loader",
+    "version": "0.20.1"
+  },
+  "cobblemon": "1.8.4",
+  "azureClientId": null,
+  "serverAddress": "tucanomc.com.br",
+  "discordUrl": "https://discord.gg/XRfkPp4RxX",
+  "cdnBaseUrl": "https://tucano-cdn.viniciuscvb3.workers.dev/",
+  "manifestPublicKey": "IHe/kblnVHvW+6Diz6mmPcnbAyMtFGMaa5rRoFnH+mI="
+}

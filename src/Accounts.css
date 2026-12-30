@@ -1,0 +1,33 @@
+.accounts {
+  margin: auto;
+  width: min(414px, 100vw - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  padding: 20px;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid #383e49;
+  border-radius: var(--radius);
+}
+.accounts[open], .accounts form { display: grid; gap: 12px; }
+.accounts::backdrop { background: rgb(0 0 0 / .68); }
+.accounts header, .account-row, .account-actions, .accounts .account-select {
+  display: flex; align-items: center; gap: 8px;
+}
+.accounts header, .accounts .account-select { justify-content: space-between; }
+.accounts h2 { font-size: 20px; font-weight: 650; }
+.accounts p, .accounts small { display: block; color: #b1bac9; font-size: 13px; overflow-wrap: anywhere; }
+.accounts button, .accounts input {
+  padding: 9px 12px; border-radius: 9px; border: 1px solid #414957; background: var(--raised);
+  min-height: 38px; font-weight: 550;
+}
+.accounts input { background: var(--canvas); border-color: #687180; width: 100%; min-width: 0; }
+.accounts input[readonly] { font: bold 18px monospace; letter-spacing: .08em; }
+.accounts button:enabled:hover { border-color: var(--muted); }
+.accounts .account-primary { color: #161007; background: var(--text); }
+.accounts .account-select { text-align: left; flex: 1; overflow-wrap: anywhere; min-width: 0; }
+.accounts [aria-pressed=true] { border-color: var(--muted); }
+.accounts [aria-pressed=true] svg { color: var(--muted); }
+.accounts .account-danger, .accounts [role=alert], .accounts [aria-invalid=true] + p { color: #ffaaa2; }
+.account-actions { justify-content: flex-end; }
+.accounts progress { width: 100%; height: 6px; accent-color: var(--muted); }

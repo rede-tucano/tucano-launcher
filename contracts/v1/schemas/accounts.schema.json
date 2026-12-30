@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tucano accounts v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "accounts"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "accounts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id", "kind", "nick", "uuid", "ownsJava", "status", "createdAt", "updatedAt"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "kind": { "enum": ["offline", "microsoft"] },
+          "nick": { "type": "string", "pattern": "^[A-Za-z0-9_]{3,16}$" },
+          "uuid": { "type": "string" },
+          "ownsJava": { "enum": [null, true] },
+          "status": { "enum": ["ready", "needs_reauth"] },
+          "createdAt": { "$ref": "#/definitions/uint" },
+          "updatedAt": { "$ref": "#/definitions/uint" }
+        },
+        "oneOf": [
+          {
+            "properties": {
+              "kind": { "const": "offline" },
+              "id": { "$ref": "#/definitions/uuid3" },
+              "uuid": { "$ref": "#/definitions/uuid3" },
+              "ownsJava": { "type": "null" },
+              "status": { "const": "ready" }
+            }
+          },
+          {
+            "properties": {
+              "kind": { "const": "microsoft" },
+              "id": { "$ref": "#/definitions/uuid4" },
+              "uuid": { "$ref": "#/definitions/uuid4" },
+              "ownsJava": { "const": true }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "uint": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 },
+    "uuid3": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-3[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "uuid4": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    }
+  }
+}

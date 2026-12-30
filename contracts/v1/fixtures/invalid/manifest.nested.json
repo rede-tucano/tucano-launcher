@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "profileId": "tucano-cobblemon",
+  "releaseSeq": 1,
+  "version": "test-1",
+  "minecraft": "1.21.1",
+  "loader": {
+    "id": "fabric-loader",
+    "version": "0.20.1",
+    "extra": true
+  },
+  "files": [
+    {
+      "path": "mods/example.jar",
+      "size": 1024,
+      "sha256": "abababababababababababababababababababababababababababababababab",
+      "url": "https://cdn.example.org/objects/abababababababababababababababababababababababababababababababab"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tucano settings v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "profileId",
+    "revision",
+    "ramGiB",
+    "offlineHistory",
+    "headsEnabled",
+    "quickPlay"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "profileId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "ramGiB": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "selectedAccountId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "offlineHistory": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_]{3,16}$"
+      }
+    },
+    "headsEnabled": {
+      "type": "boolean"
+    },
+    "quickPlay": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Tucano Cobblemon",
+  "version": "0.1.0-beta.4",
+  "identifier": "br.com.redetucano.launcher",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://127.0.0.1:1420",
+    "frontendDist": "../dist/launcher"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Tucano Cobblemon • Rede Tucano",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 720,
+        "minHeight": 480,
+        "decorations": false,
+        "shadow": true,
+        "visible": false,
+        "backgroundColor": "#080A0F",
+        "center": true
+      }
+    ],
+    "security": {
+      "capabilities": ["default"],
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src ipc: http://ipc.localhost; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    }
+  },
+  "plugins": {
+    "updater": {
+      "endpoints": ["https://tucano-cdn.viniciuscvb3.workers.dev/updates/latest.json"],
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDhFQjhDMzc2RTIwNDFCNzAKUldSd0d3VGlkc080anNoOWJZMllmSlRDRWxPN3l3c1ZoZUVhOFVVMWlZRW1yYTRCYzNOV0dlZEgK",
+      "requireSignedVersion": true,
+      "windows": { "installMode": "passive" }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "createUpdaterArtifacts": true,
+    "icon": ["icons/icon.ico", "icons/icon.png"]
+  }
+}

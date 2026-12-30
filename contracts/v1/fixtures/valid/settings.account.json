@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "profileId": "tucano-cobblemon",
+  "revision": 0,
+  "ramGiB": 4,
+  "offlineHistory": [
+    "Tucano_1"
+  ],
+  "headsEnabled": false,
+  "quickPlay": false,
+  "selectedAccountId": "test-account"
+}

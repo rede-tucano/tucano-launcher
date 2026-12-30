@@ -1,0 +1,43 @@
+fn main() -> Result<(), Box<dyn std::error::Error>> {
+    println!("cargo:rerun-if-changed=icons/icon.ico");
+    println!("cargo:rerun-if-changed=icons/icon.png");
+    let manifest = tauri_build::AppManifest::new().commands(&[
+        "profile_snapshot",
+        "open_discord",
+        "open_gitbook",
+        "list_installed_mods",
+        "check_update",
+        "install_update",
+        "launch_game",
+        "launch_prefs_get",
+        "launch_prefs_set",
+        "game_status",
+        "stop_game",
+        "open_instance_folder",
+        "list_accounts",
+        "save_offline_account",
+        "select_account",
+        "remove_account",
+        "start_microsoft_login",
+        "microsoft_login_status",
+        "open_microsoft_login",
+        "cancel_microsoft_login",
+        "refresh_account",
+        "clear_cache",
+        "delete_all_local_data",
+        "runtime_status",
+        "sync_status",
+        "check_modpack",
+        "sync_modpack",
+        "install_java21",
+        "active_job",
+        "cancel_job",
+        "memory_limits",
+        "set_memory",
+        "set_heads_enabled",
+        "server_status",
+        "player_head",
+    ]);
+    tauri_build::try_build(tauri_build::Attributes::new().app_manifest(manifest))?;
+    Ok(())
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "profileId": "tucano-cobblemon",
+  "revision": 0,
+  "items": [
+    {
+      "modId": "optional",
+      "version": "1.0",
+      "originId": "test",
+      "path": "mods/optional.jar",
+      "sha256": "efefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefef",
+      "enabled": false,
+      "dependencies": []
+    }
+  ]
+}
