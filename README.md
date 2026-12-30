@@ -3,10 +3,10 @@
 Launcher para jogar Cobblemon na Rede Tucano com Minecraft 1.21.1 e Fabric no Windows x64.
 Ele prepara o Java e o modpack em uma instância própria, fora da pasta `.minecraft`.
 
-## Beta fechado
+## Beta
 
-Acompanhe a liberação no [Discord da Rede Tucano](https://discord.gg/XRfkPp4RxX).
-O endereço reservado para o [download oficial](https://tucano-launcher-download.pages.dev) só deve ser usado após o anúncio da equipe.
+Quem participa do [Discord da Rede Tucano](https://discord.gg/XRfkPp4RxX) já pode testar o launcher.
+Baixe o instalador na [página oficial](https://tucano-launcher-download.pages.dev).
 Na versão Beta, o SmartScreen pode mostrar um aviso de fornecedor desconhecido porque o instalador ainda não tem certificado comercial do Windows. Se tiver dúvida sobre a origem do arquivo, interrompa a instalação e procure a equipe.
 
 ## Segurança e privacidade
