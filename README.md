@@ -16,6 +16,10 @@ Na versão Beta, o SmartScreen pode mostrar um aviso de fornecedor desconhecido 
 - O relatório de falha copiado inclui um diagnóstico predefinido, a versão do jogo e do launcher e o código de saída, quando disponível. O log bruto fica no computador.
 - Em Privacidade, você decide sobre as consultas externas para avatares. Elas podem compartilhar nick, UUID e endereço IP com os serviços indicados na tela.
 
+## Code signing policy
+
+Consulte a [Code signing policy](CODE_SIGNING_POLICY.md), a [política de privacidade](PRIVACY.md), o [canal de segurança](SECURITY.md) e a [licença MIT do código](LICENSE). A [integração com a SignPath](docs/SIGNPATH.md) está em planejamento. O projeto ainda não recebeu um certificado da Fundação.
+
 ## Para quem contribui
 
 Use Windows x64 com Node.js 22.12 ou superior, npm, Rust estável, Visual Studio Build Tools com C++ e Windows SDK, e WebView2.
